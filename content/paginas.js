@@ -27,7 +27,7 @@ module.exports = [
     file: 'index.html',
     path: '/',
     fullTitle: 'Talleres STEM y consultoría educativa para colegios en Bogotá | Fundación PhyMaC',
-    description: 'Robótica, astronomía y semilleros STEM por retos para colegios de Bogotá y la Sabana de Occidente, y consultoría educativa para equipos docentes.',
+    description: 'Robótica, astronomía y proyectos STEM por retos para colegios de Bogotá y la Sabana de Occidente, y consultoría educativa para equipos docentes.',
     image: IMG + 'robotica-mesa.jpg',
     identity: true,
     blocks: [
@@ -38,10 +38,10 @@ module.exports = [
         // El lema de siempre de PhyMaC (se edita en config.js → content.hero.subtitle).
         tagline: CONFIG.content.hero.subtitle,
         lead: 'Tus estudiantes resuelven retos reales construyendo, midiendo y programando. Y tu equipo docente cuenta con acompañamiento para llevar la ciencia experimental al currículo.',
-        chips: ['Robótica', 'Astronomía', 'Semilleros STEM', 'Formación docente'],
+        chips: ['Robótica', 'Astronomía', 'Proyectos STEM', 'Formación docente'],
         img: IMG + 'robotica-ninas.jpg',
         alt: 'Dos estudiantes sonríen mientras sostienen sus montajes electrónicos',
-        badge: { n: '16', t: 'semanas de robótica PhyMaC para la Fundación CreSiendo (2026)' },
+        badge: { n: '16', t: 'Semanas de robótica PhyMaC para la Fundación CreSiendo (2026)' },
         primary: { t: 'Solicitar propuesta', h: '/solicitar-propuesta/' },
         secondary: { t: 'Ver programas', h: '/colegios/' }
       },
@@ -52,7 +52,7 @@ module.exports = [
         h2: 'Para tus estudiantes y para tu equipo docente',
         intro: 'Trabajamos con el colegio completo: los retos en el aula y el acompañamiento a quienes enseñan.',
         items: [
-          { img: IMG + 'programacion-logro.jpg', alt: 'Dos estudiantes sonríen frente al portátil donde programaron una figura', tag: 'Estudiantes', h3: 'Programas para colegios', p: 'Talleres, cursos y semilleros de robótica, astronomía y ciencia por retos, de 1 a 32 sesiones.', href: '/colegios/', link: 'Ver programas' },
+          { img: IMG + 'programacion-logro.jpg', alt: 'Dos estudiantes sonríen frente al portátil donde programaron una figura', tag: 'Estudiantes', h3: 'Programas para colegios', p: 'Talleres, cursos y proyectos de robótica, astronomía y ciencia por retos, de 1 a 32 sesiones.', href: '/colegios/', link: 'Ver programas' },
           { img: IMG + 'upn-astronomia.jpg', alt: 'Grupo de futuros docentes reunidos en un aula después de un taller de astronomía', tag: 'Docentes y directivos', h3: 'Consultoría educativa', p: 'Diseño curricular, formación docente y evaluación de iniciativas STEM, ajustados a cada institución.', href: '/consultoria-educativa/', link: 'Ver consultoría' }
         ]
       },
@@ -74,10 +74,10 @@ module.exports = [
         eyebrow: 'En 2026',
         h2: 'Lo que llevamos hecho',
         items: [
-          ['16', 'semanas de robótica PhyMaC para la Fundación CreSiendo'],
-          ['60+', 'futuros docentes en el taller de astronomía de la Universidad Pedagógica Nacional'],
-          [N_EPISODIOS, 'conversaciones con docentes en Hablando con profes'],
-          [String(CONFIG.publicaciones.length), 'libros de física del profesor Paco H. Talero L.']
+          ['16', 'Semanas de robótica PhyMaC para la Fundación CreSiendo'],
+          ['60+', 'Futuros docentes en el taller de astronomía de la Universidad Pedagógica Nacional'],
+          [N_EPISODIOS, 'Conversaciones con docentes en Hablando con profes'],
+          [String(CONFIG.publicaciones.length), 'Libros de física del profesor Paco H. Talero L.']
         ]
       },
       {
@@ -120,7 +120,7 @@ module.exports = [
       {
         type: 'hero-simple',
         eyebrow: 'Servicios',
-        h1: 'Qué hacemos',
+        h1: '¿Qué hacemos?',
         lead: 'Programas prácticos para estudiantes, docentes e instituciones que quieren enseñar ciencia y tecnología a partir de retos reales.',
         primary: { t: 'Solicitar propuesta', h: '/solicitar-propuesta/' }
       },

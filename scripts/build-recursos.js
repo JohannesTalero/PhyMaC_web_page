@@ -18,7 +18,7 @@ function render(ep) {
 <div class="actions"><a class="button" href="/biblioteca.html#guia-${encodeURIComponent(ep.slug)}">Descargar la guía</a><a class="button ghost" href="/episodios/${encodeURIComponent(ep.slug)}/">Ver el episodio</a></div></div></div>
 ${thumb ? `<div class="hero-media" data-enter><div><div class="frame" style="aspect-ratio:16/9"><img src="${esc(thumb)}" alt="" width="1280" height="720" fetchpriority="high"></div></div></div>` : ''}
 </div></div></section>
-<section class="bg-paper"><div class="wrap"><div class="split" style="align-items:start"><div><span class="eyebrow">Sobre este recurso</span><h2>Qué encontrarás en la guía</h2>
+<section class="bg-paper"><div class="wrap"><div class="split" style="align-items:start"><div><span class="eyebrow">Sobre este recurso</span><h2>¿Qué encontrarás en la guía?</h2>
 <p>Esta guía acompaña el episodio <a href="/episodios/${encodeURIComponent(ep.slug)}/">${esc(ep.titulo.trim())}</a> de Hablando con profes${guest ? `, con ${esc(guest)}` : ''}. Resume las ideas de la conversación y propone actividades para adaptar a tu grupo y contexto.</p>
 <p>La descarga es gratuita: solo te pedimos nombre, correo y rol para saber quién usa nuestros materiales.</p></div>
 ${themes ? `<div class="card"><h3>Temas de la conversación</h3><ul class="checks">${themes}</ul></div>` : ''}</div></div></section>`;

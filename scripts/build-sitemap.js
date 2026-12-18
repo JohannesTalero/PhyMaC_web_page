@@ -15,7 +15,7 @@ const PAGINAS = [
   { archivo: 'colegios/index.html', url: 'colegios/', priority: '0.9', changefreq: 'monthly' },
   { archivo: 'colegios/robotica/index.html', url: 'colegios/robotica/', priority: '0.8', changefreq: 'monthly' },
   { archivo: 'colegios/astronomia/index.html', url: 'colegios/astronomia/', priority: '0.8', changefreq: 'monthly' },
-  { archivo: 'colegios/semilleros-stem/index.html', url: 'colegios/semilleros-stem/', priority: '0.8', changefreq: 'monthly' },
+  { archivo: 'colegios/proyectos-stem/index.html', url: 'colegios/proyectos-stem/', priority: '0.8', changefreq: 'monthly' },
   { archivo: 'consultoria-educativa/index.html', url: 'consultoria-educativa/', priority: '0.9', changefreq: 'monthly' },
   { archivo: 'consultoria-educativa/curriculo/index.html', url: 'consultoria-educativa/curriculo/', priority: '0.8', changefreq: 'monthly' },
   { archivo: 'consultoria-educativa/formacion-docente/index.html', url: 'consultoria-educativa/formacion-docente/', priority: '0.8', changefreq: 'monthly' },

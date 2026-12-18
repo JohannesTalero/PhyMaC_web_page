@@ -45,14 +45,14 @@ const FORMATOS = {
   items: [
     { count: '1–2', unit: 'sesiones', h3: 'Taller piloto', p: 'Un reto completo en una jornada: pregunta, construcción, prueba y cierre.', list: ['Reto y actividad guiada', 'Artefacto o registro de observación', 'Conversación de cierre con el grupo'] },
     { count: '8–12', unit: 'sesiones', h3: 'Curso', p: 'Una secuencia de retos que avanza en dificultad durante un periodo académico.', list: ['Secuencia y objetivos por sesión', 'Materiales y proyectos', 'Rúbrica para valorar el proceso'], featured: true },
-    { count: '16–32', unit: 'sesiones', h3: 'Semillero', p: 'Un grupo estable que trabaja todo el semestre o el año en proyectos propios.', list: ['Trayectoria y seguimiento', 'Portafolio de cada equipo', 'Muestra final abierta a la comunidad'] }
+    { count: '16–32', unit: 'sesiones', h3: 'Proyecto', p: 'Un grupo estable que trabaja todo el semestre o el año en un reto propio.', list: ['Trayectoria y seguimiento', 'Portafolio de cada equipo', 'Muestra final abierta a la comunidad'] }
   ]
 };
 
 const PROCESO_COLEGIOS = {
   type: 'steps',
   id: 'proceso',
-  eyebrow: 'Cómo trabajamos',
+  eyebrow: '¿Cómo trabajamos?',
   h2: 'De la primera conversación a la muestra final',
   intro: 'El colegio sabe desde el principio qué se hará, quién lo hace y cómo se va a documentar.',
   items: [
@@ -70,7 +70,7 @@ module.exports = [
   {
     path: '/colegios/',
     title: 'Programas STEM para colegios en Bogotá',
-    description: 'Talleres, cursos y semilleros de robótica, astronomía y ciencia por retos para colegios de Bogotá y la Sabana de Occidente. Formatos de 1 a 32 sesiones.',
+    description: 'Talleres, cursos y proyectos de robótica, astronomía y ciencia por retos para colegios de Bogotá y la Sabana de Occidente. Formatos de 1 a 32 sesiones.',
     crumbs: [['Programas para colegios', '/colegios/']],
     image: IMG + 'robotica-mesa.jpg',
     service: { name: 'Programas STEM para colegios', type: 'Programa educativo' },
@@ -78,12 +78,12 @@ module.exports = [
       {
         type: 'hero',
         eyebrow: 'Programas para colegios',
-        h1: 'Talleres y semilleros [[STEM]] para colegios',
+        h1: 'Talleres y proyectos [[STEM]] para colegios',
         lead: 'Tus estudiantes construyen un cohete, programan un robot o miden una sombra para responder una pregunta de ciencia. Diseñamos cada programa con el colegio: grados, duración, espacios y materiales.',
-        chips: ['Robótica', 'Astronomía', 'Semilleros STEM', 'Bogotá y Sabana de Occidente'],
+        chips: ['Robótica', 'Astronomía', 'Proyectos STEM', 'Bogotá y Sabana de Occidente'],
         img: IMG + 'programacion-celebracion.jpg',
         alt: 'Dos estudiantes celebran en el taller de programación mientras un facilitador acompaña al grupo',
-        badge: { n: '16', t: 'semanas de robótica PhyMaC para la Fundación CreSiendo (2026)' },
+        badge: { n: '16', t: 'Semanas de robótica PhyMaC para la Fundación CreSiendo (2026)' },
         primary: PROPUESTA('colegios'),
         secondary: { t: 'Ver los formatos', h: '#formatos' }
       },
@@ -92,11 +92,11 @@ module.exports = [
         id: 'lineas',
         eyebrow: 'Líneas de trabajo',
         h2: 'Tres puertas de entrada a la ciencia',
-        intro: 'Cada línea parte de una pregunta que el grupo puede investigar con las manos. Se pueden combinar dentro de un mismo semillero.',
+        intro: 'Cada línea parte de una pregunta que el grupo puede investigar con las manos. Se pueden combinar dentro de un mismo proyecto.',
         items: [
           { img: IMG + 'robotica-ninas.jpg', alt: 'Dos estudiantes sonríen mientras sostienen sus montajes electrónicos', tag: 'Robótica', h3: 'Robótica educativa', p: 'Instrucciones, sensores y motores para entender cómo se mueve una máquina y por qué falla.', href: '/colegios/robotica/', link: 'Conocer robótica' },
           { img: IMG + 'upn-astronomia.jpg', alt: 'Grupo de futuros docentes reunidos en un aula después de un taller de astronomía', tag: 'Astronomía', h3: 'Astronomía escolar', p: 'Sombras, el paso cenital y el movimiento del Sol: el cielo como laboratorio a plena luz del día.', href: '/colegios/astronomia/', link: 'Conocer astronomía' },
-          { img: IMG + 'robotica-facilitadora.jpg', alt: 'Una facilitadora acompaña a un equipo que prueba su carro robot sobre la cuadrícula', tag: 'Semilleros', h3: 'Semilleros STEM', p: 'Un grupo estable que trabaja un semestre o un año en proyectos propios y los muestra al final.', href: '/colegios/semilleros-stem/', link: 'Conocer semilleros' }
+          { img: IMG + 'robotica-facilitadora.jpg', alt: 'Una facilitadora acompaña a un equipo que prueba su carro robot sobre la cuadrícula', tag: 'Proyectos', h3: 'Proyectos STEM', p: 'Un grupo estable que trabaja un semestre o un año en un reto propio y lo muestra al final.', href: '/colegios/proyectos-stem/', link: 'Conocer proyectos' }
         ]
       },
       FORMATOS,
@@ -129,7 +129,7 @@ module.exports = [
         items: [
           ['¿Para qué grados son los programas?', 'Hemos trabajado con niños desde los 8 años, con adolescentes y con estudiantes universitarios. Ajustamos el reto y el lenguaje a cada grupo; en la conversación inicial definimos los grados.'],
           ['¿Necesitamos comprar kits de robótica?', 'No necesariamente. Podemos trabajar con materiales sencillos o con los kits que ya tenga el colegio. Si hacen falta equipos, la propuesta incluye la lista y las opciones.'],
-          ['¿Las sesiones son dentro de la jornada o extracurriculares?', 'Las dos opciones funcionan. Un semillero suele ser extracurricular; un curso puede integrarse a una asignatura de ciencias o tecnología.'],
+          ['¿Las sesiones son dentro de la jornada o extracurriculares?', 'Las dos opciones funcionan. Un proyecto suele ser extracurricular; un curso puede integrarse a una asignatura de ciencias o tecnología.'],
           ['¿Dónde trabajan?', 'Trabajamos de forma presencial en Bogotá y la Sabana de Occidente (Mosquera, Funza, Madrid). Para otras ciudades, escríbenos y revisamos la logística.'],
           ['¿Cómo sabemos qué aprendieron los estudiantes?', 'Cada formato incluye una forma de documentar: registros de observación, portafolio o rúbrica. Distinguimos entre participación, satisfacción y aprendizaje en el informe de cierre.']
         ]
@@ -142,7 +142,7 @@ module.exports = [
   {
     path: '/colegios/robotica/',
     title: 'Talleres de robótica educativa para colegios',
-    description: 'Talleres, cursos y semilleros de robótica educativa y pensamiento computacional para colegios en Bogotá. Construir, programar y entender por qué se mueve un robot.',
+    description: 'Talleres, cursos y proyectos de robótica educativa y pensamiento computacional para colegios en Bogotá. Construir, programar y entender por qué se mueve un robot.',
     crumbs: [['Programas para colegios', '/colegios/'], ['Robótica educativa', '/colegios/robotica/']],
     image: IMG + 'robotica-ninas.jpg',
     service: { name: 'Talleres de robótica educativa', type: 'Taller educativo' },
@@ -152,16 +152,16 @@ module.exports = [
         eyebrow: 'Robótica educativa',
         h1: 'Talleres de [[robótica]] para colegios',
         lead: 'Más que ensamblar un robot: entender qué instrucciones sigue, qué lo hace moverse y cómo se corrige cuando falla. Pensamiento computacional que no depende de la herramienta de moda.',
-        chips: ['Desde 8 años', 'Kits del colegio o materiales sencillos', 'Taller, curso o semillero'],
+        chips: ['Desde 8 años', 'Kits del colegio o materiales sencillos', 'Taller, curso o proyecto'],
         img: IMG + 'robotica-ninas.jpg',
         alt: 'Dos estudiantes sonríen mientras sostienen sus montajes electrónicos',
-        badge: { n: '16', t: 'semanas de robótica PhyMaC para la Fundación CreSiendo' },
+        badge: { n: '16', t: 'Semanas de robótica PhyMaC para la Fundación CreSiendo' },
         primary: PROPUESTA('colegios'),
         secondary: { t: 'Ver la experiencia', h: '#experiencia' }
       },
       {
         type: 'cards',
-        eyebrow: 'Qué se aprende',
+        eyebrow: '¿Qué se aprende?',
         h2: 'Cuatro habilidades que se quedan',
         intro: 'La programación cambia cada año. Descomponer un problema, reconocer patrones y probar una solución siguen siendo la base.',
         cols: 4,
@@ -228,7 +228,7 @@ module.exports = [
   {
     path: '/colegios/astronomia/',
     title: 'Talleres de astronomía escolar para colegios',
-    description: 'Talleres, clubes y semilleros de astronomía escolar en Bogotá: sombras, paso cenital y movimiento del Sol con protocolos de observación segura.',
+    description: 'Talleres, clubes y proyectos de astronomía escolar en Bogotá: sombras, paso cenital y movimiento del Sol con protocolos de observación segura.',
     crumbs: [['Programas para colegios', '/colegios/'], ['Astronomía escolar', '/colegios/astronomia/']],
     image: IMG + 'upn-astronomia.jpg',
     service: { name: 'Talleres de astronomía escolar', type: 'Taller educativo' },
@@ -238,10 +238,10 @@ module.exports = [
         eyebrow: 'Astronomía escolar',
         h1: 'Talleres de [[astronomía]] para colegios',
         lead: 'El cielo se puede estudiar a plena luz del día. Con una sombra, un palo y un reloj, los estudiantes descubren el paso cenital, el movimiento aparente del Sol y por qué Bogotá vive dos días al año sin sombras.',
-        chips: ['Astronomía diurna', 'Observación segura', 'Taller, club o semillero'],
+        chips: ['Astronomía diurna', 'Observación segura', 'Taller, club o proyecto'],
         img: IMG + 'upn-astronomia.jpg',
         alt: 'Grupo de más de 60 futuros docentes después del taller de astronomía en la Universidad Pedagógica Nacional',
-        badge: { n: '60+', t: 'futuros docentes en el taller de la Universidad Pedagógica Nacional' },
+        badge: { n: '60+', t: 'Futuros docentes en el taller de la Universidad Pedagógica Nacional' },
         primary: PROPUESTA('colegios'),
         secondary: { t: 'Ver la experiencia', h: '#experiencia' }
       },
@@ -256,7 +256,7 @@ module.exports = [
           { icon: 'moon', h3: '¿La Luna rota o no?', p: 'Un modelo con el propio cuerpo para entender por qué siempre vemos la misma cara de la Luna.' },
           { icon: 'globe', h3: 'El Sol que no se oculta', p: 'Por qué en los polos hay sol de medianoche, explicado con una lámpara y un globo terráqueo.' },
           { icon: 'ruler', h3: 'Medir la Tierra', p: 'Repetir el experimento de Eratóstenes comparando sombras con otro colegio.' },
-          { icon: 'star', h3: 'Mapa del cielo nocturno', p: 'Para clubes y semilleros: reconocer constelaciones y planear una noche de observación.' }
+          { icon: 'star', h3: 'Mapa del cielo nocturno', p: 'Para clubes y proyectos: reconocer constelaciones y planear una noche de observación.' }
         ]
       },
       {
@@ -290,24 +290,24 @@ module.exports = [
     ]
   },
 
-  // ---------------------------------------------------------------- SEMILLEROS
+  // ---------------------------------------------------------------- PROYECTOS
   {
-    path: '/colegios/semilleros-stem/',
-    title: 'Semilleros STEM para colegios',
-    description: 'Semilleros STEM de 16 a 32 sesiones para colegios: un grupo estable, proyectos propios, portafolio por equipo y una muestra final abierta a la comunidad.',
-    crumbs: [['Programas para colegios', '/colegios/'], ['Semilleros STEM', '/colegios/semilleros-stem/']],
+    path: '/colegios/proyectos-stem/',
+    title: 'Proyectos STEM para colegios',
+    description: 'Proyectos STEM de 16 a 32 sesiones para colegios: un grupo estable, retos propios, portafolio por equipo y una muestra final abierta a la comunidad.',
+    crumbs: [['Programas para colegios', '/colegios/'], ['Proyectos STEM', '/colegios/proyectos-stem/']],
     image: IMG + 'cresiendo-grupo.jpg',
-    service: { name: 'Semilleros STEM', type: 'Programa educativo' },
+    service: { name: 'Proyectos STEM', type: 'Programa educativo' },
     blocks: [
       {
         type: 'hero',
-        eyebrow: 'Semilleros STEM',
-        h1: 'Semilleros [[STEM]] que terminan en una muestra',
+        eyebrow: 'Proyectos STEM',
+        h1: 'Proyectos [[STEM]] que terminan en una muestra',
         lead: 'Un grupo estable de estudiantes que se reúne cada semana durante un semestre o un año, elige un problema de su entorno y construye una solución que presenta ante su comunidad.',
         chips: ['16 a 32 sesiones', 'Portafolio por equipo', 'Muestra final'],
         img: IMG + 'cresiendo-grupo.jpg',
-        alt: 'Niños, niñas y facilitadores posan junto a los robots que construyeron en el semillero',
-        badge: { n: '16–32', t: 'sesiones de trabajo con el mismo grupo' },
+        alt: 'Niños, niñas y facilitadores posan junto a los robots que construyeron en el proyecto',
+        badge: { n: '16–32', t: 'Sesiones de trabajo con el mismo grupo' },
         primary: PROPUESTA('colegios'),
         secondary: { t: 'Ver la trayectoria', h: '#trayectoria' }
       },
@@ -316,11 +316,11 @@ module.exports = [
         id: 'trayectoria',
         eyebrow: 'Trayectoria',
         h2: 'Cuatro etapas a lo largo del año',
-        intro: 'Las primeras semanas son retos cortos; las últimas, un proyecto que el grupo elige.',
+        intro: 'Las primeras semanas son retos cortos; las últimas, la solución a un problema que el grupo elige.',
         items: [
           { h3: 'Exploración', p: 'Retos cortos de robótica, física y astronomía para conocer herramientas y descubrir intereses.' },
           { h3: 'Pregunta propia', p: 'Cada equipo identifica un problema de su colegio o su barrio que quiere resolver.' },
-          { h3: 'Proyecto', p: 'Diseño, prototipos y pruebas, con registro en el portafolio del equipo.' },
+          { h3: 'Construcción', p: 'Diseño, prototipos y pruebas, con registro en el portafolio del equipo.' },
           { h3: 'Muestra final', p: 'Los equipos presentan su artefacto a familias, docentes y otros estudiantes.' }
         ]
       },
@@ -331,7 +331,7 @@ module.exports = [
         eyebrow: 'Evaluación',
         h2: 'Un portafolio en vez de un examen',
         p: ['Cada equipo documenta lo que intentó, lo que falló y lo que cambió. Ese portafolio es la evidencia del aprendizaje y la base del informe para el colegio.'],
-        list: ['<strong>Bitácora por sesión</strong>: lo que haré, lo que necesito, lo que aplico.', '<strong>Rúbrica compartida</strong> que los estudiantes conocen desde el inicio.', '<strong>Informe de cierre</strong> que distingue participación, satisfacción y aprendizaje.'],
+        list: ['<strong>Bitácora</strong>: lo que haré, lo que necesito, lo que aplico.', '<strong>Rúbrica</strong> que los estudiantes conocen desde el inicio.', '<strong>Informe de cierre</strong> que distingue participación, satisfacción y aprendizaje.'],
         imgs: [
           { src: IMG + 'electronica-medicion.jpg', alt: 'Un estudiante mide con un multímetro el circuito que armó' },
           { src: IMG + 'taller-invernadero.jpg', alt: 'Un grupo trabaja en una mesa larga con hojas de registro durante el taller' },
@@ -341,9 +341,9 @@ module.exports = [
       {
         type: 'cards',
         eyebrow: 'Para el colegio',
-        h2: 'Qué recibe la institución',
+        h2: '¿Qué recibe la institución?',
         items: [
-          { icon: 'clipboard', h3: 'Plan del semillero', p: 'Calendario, objetivos por etapa y materiales necesarios, aprobados antes de empezar.' },
+          { icon: 'clipboard', h3: 'Plan del proyecto', p: 'Calendario, objetivos por etapa y materiales necesarios, aprobados antes de empezar.' },
           { icon: 'users', h3: 'Acompañamiento docente', p: 'El docente del colegio participa en las sesiones y recibe las guías para continuar.' },
           { icon: 'chart', h3: 'Informe de resultados', p: 'Lo observado en el grupo, los productos de cada equipo y recomendaciones para el siguiente año.' }
         ]
@@ -351,18 +351,18 @@ module.exports = [
       {
         type: 'cases',
         eyebrow: 'Experiencia',
-        h2: 'Un semillero de robótica en 2026',
+        h2: 'Un proyecto de robótica en 2026',
         items: [
-          { img: IMG + 'cresiendo-cierre.jpg', alt: 'Participantes muestran sus carros robot el día del cierre', tag: 'Robótica · 16 semanas', h3: 'Semillero PhyMaC para la Fundación CreSiendo', p: 'Durante 16 semanas, el mismo grupo de niños, niñas y adolescentes avanzó de sus primeras instrucciones a carros robot programados. Algunos descubrieron estos lenguajes por primera vez; otros profundizaron lo que ya sabían.', facts: [['Duración', '16 semanas'], ['Línea', 'Pensamiento computacional y robótica']], post: '16-semanas', link: 'Leer la experiencia' }
+          { img: IMG + 'cresiendo-cierre.jpg', alt: 'Participantes muestran sus carros robot el día del cierre', tag: 'Robótica · 16 semanas', h3: 'Proyecto PhyMaC para la Fundación CreSiendo', p: 'Durante 16 semanas, el mismo grupo de niños, niñas y adolescentes avanzó de sus primeras instrucciones a carros robot programados. Algunos descubrieron estos lenguajes por primera vez; otros profundizaron lo que ya sabían.', facts: [['Duración', '16 semanas'], ['Línea', 'Pensamiento computacional y robótica']], post: '16-semanas', link: 'Leer la experiencia' }
         ]
       },
       {
         type: 'faq',
-        h2: 'Preguntas sobre semilleros',
+        h2: 'Preguntas sobre proyectos',
         items: [
-          ['¿Cada cuánto se reúne el semillero?', 'Lo usual es una sesión semanal de dos horas. Un semillero de 16 sesiones cubre un semestre; uno de 32, el año escolar.'],
+          ['¿Cada cuánto se reúne el grupo?', 'Lo usual es una sesión semanal de dos horas. Un proyecto de 16 sesiones cubre un semestre; uno de 32, el año escolar.'],
           ['¿Pueden mezclarse grados?', 'Sí, y suele funcionar bien: en El Rosal, dos jóvenes de 15 años guiaron a los participantes de 8 a 10. Lo acordamos según el grupo.'],
-          ['¿Qué pasa con el semillero cuando termina el programa?', 'Entregamos las guías y el plan al docente acompañante para que el colegio pueda continuar con su propio equipo.']
+          ['¿Qué pasa con el proyecto cuando termina el programa?', 'Entregamos las guías y el plan al docente acompañante para que el colegio pueda continuar con su propio equipo.']
         ]
       },
       CTA_COLEGIOS
@@ -388,7 +388,7 @@ module.exports = [
         chips: ['Diagnóstico', 'Currículo STEM', 'Formación docente', 'Evaluación'],
         img: IMG + 'facilitador-tablero.jpg',
         alt: 'Un facilitador escribe en el tablero los pasos de la sesión',
-        badge: { n: '10', t: 'conversaciones con docentes en la serie Hablando con profes' },
+        badge: { n: '10', t: 'Conversaciones con docentes en la serie Hablando con profes' },
         primary: { t: 'Agendar reunión de diagnóstico', h: '/solicitar-propuesta/?servicio=consultoria-educativa' },
         secondary: { t: 'Ver los servicios', h: '#servicios' }
       },
@@ -411,7 +411,7 @@ module.exports = [
         type: 'steps',
         bg: 'blue',
         eyebrow: 'Proceso',
-        h2: 'Cómo empieza una consultoría',
+        h2: '¿Cómo empieza una consultoría?',
         n: 5,
         items: [
           { h3: 'Descubrimiento', p: 'Reunión con la dirección académica para entender la necesidad.' },
@@ -434,7 +434,7 @@ module.exports = [
       {
         type: 'split',
         bg: 'paper',
-        eyebrow: 'Por qué nosotros',
+        eyebrow: '¿Por qué nosotros?',
         h2: 'Una fundación que también está en el aula',
         p: ['No hablamos de metodologías activas desde afuera: las usamos cada semana con niños, jóvenes y futuros docentes. Y conversamos con profesores de física, matemáticas y tecnología en nuestra serie Hablando con profes, de donde salen las guías que compartimos.'],
         list: ['Experiencias documentadas con fundaciones y universidades.', 'Diez guías docentes publicadas a partir de la serie.', 'Dos libros de física conceptual del profesor Paco H. Talero L.'],
@@ -473,7 +473,7 @@ module.exports = [
         chips: ['Mapa curricular', 'Secuencias de retos', 'Rúbricas'],
         img: IMG + 'cuadricula-robot.jpg',
         alt: 'Dos estudiantes planean en una cuadrícula el recorrido de su robot',
-        badge: { n: '3', t: 'entregables: mapa, secuencias y rúbricas' },
+        badge: { n: '3', t: 'Entregables: mapa, secuencias y rúbricas' },
         primary: { t: 'Agendar reunión', h: '/solicitar-propuesta/?servicio=consultoria-educativa' },
         secondary: { t: 'Ver entregables', h: '#entregables' }
       },
@@ -492,7 +492,7 @@ module.exports = [
         type: 'steps',
         bg: 'paper',
         eyebrow: 'Proceso',
-        h2: 'Cómo construimos el currículo',
+        h2: '¿Cómo construimos el currículo?',
         items: [
           { h3: 'Inventario', p: 'Revisamos el plan de estudios y las actividades STEM que ya existen.' },
           { h3: 'Mapa', p: 'Proponemos la progresión por grados con el equipo de área.' },
@@ -537,7 +537,7 @@ module.exports = [
         chips: ['Talleres prácticos', 'Guías listas para usar', 'Acompañamiento en el aula'],
         img: IMG + 'upn-astronomia.jpg',
         alt: 'Futuros docentes de la Universidad Pedagógica Nacional después de un taller',
-        badge: { n: '60+', t: 'futuros docentes en un solo taller de astronomía' },
+        badge: { n: '60+', t: 'Futuros docentes en un solo taller de astronomía' },
         primary: { t: 'Agendar reunión', h: '/solicitar-propuesta/?servicio=consultoria-educativa' },
         secondary: { t: 'Ver el programa', h: '#programa' }
       },
@@ -604,7 +604,7 @@ module.exports = [
         chips: ['Indicadores', 'Instrumentos', 'Informe de hallazgos'],
         img: IMG + 'estudiantes-registro.jpg',
         alt: 'Estudiantes registran en papel lo que observaron durante un reto',
-        badge: { n: '3', t: 'niveles que separamos: participación, satisfacción y aprendizaje' },
+        badge: { n: '3', t: 'Niveles que separamos: participación, satisfacción y aprendizaje' },
         primary: { t: 'Agendar reunión', h: '/solicitar-propuesta/?servicio=consultoria-educativa' },
         secondary: { t: 'Ver el enfoque', h: '#enfoque' }
       },
@@ -624,7 +624,7 @@ module.exports = [
         type: 'steps',
         bg: 'blue',
         eyebrow: 'Proceso',
-        h2: 'Cómo evaluamos un programa',
+        h2: '¿Cómo evaluamos un programa?',
         items: [
           { h3: 'Preguntas', p: 'Qué quiere saber la institución y para qué decisión.' },
           { h3: 'Indicadores', p: 'Qué evidencia respondería cada pregunta.' },
@@ -670,7 +670,7 @@ module.exports = [
         chips: ['Fundación CreSiendo', 'Universidad Pedagógica Nacional', 'Vereda El Rosal'],
         img: IMG + 'cresiendo-cierre.jpg',
         alt: 'Participantes y facilitadores en el cierre del taller de robótica',
-        badge: { n: '3', t: 'experiencias documentadas en 2026' },
+        badge: { n: '3', t: 'Experiencias documentadas en 2026' },
         primary: PROPUESTA('colegios'),
         secondary: { t: 'Leer los casos', h: '#casos' }
       },
@@ -680,7 +680,7 @@ module.exports = [
         eyebrow: 'Casos',
         h2: 'Experiencias 2026',
         items: [
-          { img: IMG + 'cresiendo-cierre.jpg', alt: 'Niños y facilitadores muestran sus carros robot en el cierre', tag: 'Robótica · Semillero', h3: 'Pensamiento computacional y robótica', p: 'La Fundación CreSiendo nos pidió un taller justo cuando discutíamos qué sentido tiene aprender a programar si la IA escribe el código. Durante 16 semanas, el grupo construyó y programó carros robot y se preguntó qué principios físicos y lógicos los hacen funcionar.', facts: [['Para', 'Fundación CreSiendo'], ['Diseñado y dictado por', 'PhyMaC'], ['Población', 'Niños, niñas y adolescentes'], ['Duración', '16 semanas en 2026'], ['Producto', 'Carros robot programados']], note: 'Lo observado: participantes que se acercaron por primera vez a lenguajes de programación y otros que profundizaron conocimientos previos. No aplicamos una medición formal de aprendizaje.', post: '16-semanas', link: 'Leer la experiencia' },
+          { img: IMG + 'cresiendo-cierre.jpg', alt: 'Niños y facilitadores muestran sus carros robot en el cierre', tag: 'Robótica · Proyecto', h3: 'Pensamiento computacional y robótica', p: 'La Fundación CreSiendo nos pidió un taller justo cuando discutíamos qué sentido tiene aprender a programar si la IA escribe el código. Durante 16 semanas, el grupo construyó y programó carros robot y se preguntó qué principios físicos y lógicos los hacen funcionar.', facts: [['Para', 'Fundación CreSiendo'], ['Diseñado y dictado por', 'PhyMaC'], ['Población', 'Niños, niñas y adolescentes'], ['Duración', '16 semanas en 2026'], ['Producto', 'Carros robot programados']], note: 'Lo observado: participantes que se acercaron por primera vez a lenguajes de programación y otros que profundizaron conocimientos previos. No aplicamos una medición formal de aprendizaje.', post: '16-semanas', link: 'Leer la experiencia' },
           { img: IMG + 'upn-astronomia.jpg', alt: 'Futuros docentes reunidos después del taller de astronomía', tag: 'Astronomía · Formación docente', h3: 'La sombra que desaparece y el Sol que no se oculta', p: 'Un taller de astronomía diurna para estudiantes de licenciatura de áreas no científicas: el sol de medianoche, el paso cenital y la geometría del movimiento celeste, explicados para quienes van a enseñar.', facts: [['Para', 'Universidad Pedagógica Nacional'], ['Diseñado y dictado por', 'PhyMaC'], ['Población', 'Más de 60 futuros docentes'], ['Fecha', '27 de marzo de 2026'], ['Formato', 'Taller de una jornada']], note: 'Fue posible por la invitación de la profesora Nidia Lugo, invitada también del episodio 2 de Hablando con profes.', post: 'sol-te-sorprend', link: 'Leer la experiencia' },
           { img: IMG + 'rosal-cohetes.jpg', alt: 'Niños prueban sus cohetes de globo bajo una carpa', tag: 'Física · Taller piloto', h3: 'Acción y reacción en El Rosal', p: 'Con globos, pitillos y cinta, niños y jóvenes construyeron cohetes impulsados por aire para ver funcionar la tercera ley de Newton. Los más pequeños encontraron el reto exigente; dos jóvenes de 15 años asumieron el rol de monitores.', facts: [['Para', 'Fundación CreSiendo'], ['Diseñado y dictado por', 'PhyMaC'], ['Población', 'Niños y jóvenes de 8 a 15 años'], ['Lugar', 'Vereda El Rosal'], ['Formato', 'Una jornada']], note: 'Observamos preguntas, ajustes a los prototipos y explicaciones iniciales del fenómeno. No medimos cambios de aprendizaje atribuibles a la actividad.', post: 'accion-reaccion', link: 'Leer la experiencia' }
         ]
@@ -700,8 +700,8 @@ module.exports = [
       },
       {
         type: 'split',
-        eyebrow: 'Cómo documentamos',
-        h2: 'Qué incluye cada caso',
+        eyebrow: '¿Cómo documentamos?',
+        h2: '¿Qué incluye cada caso?',
         p: ['Publicamos una experiencia solo con permiso del aliado y sin datos que identifiquen a menores. Cada caso sigue la misma estructura para que una institución pueda compararlo con su propio contexto.'],
         list: ['Aliado, fecha, población y duración', 'El reto y el método', 'Los productos y la evidencia recogida', 'Lo que observamos y sus limitaciones'],
         img: IMG + 'circuito-multimetro.jpg',
@@ -730,7 +730,7 @@ module.exports = [
         chips: ['Lo que haré', 'Lo que necesito', 'Lo que aplico'],
         img: IMG + 'experimento-globos.jpg',
         alt: 'Niños prueban al aire libre un experimento con globos',
-        badge: { n: '3', t: 'fases que se repiten en cada reto' },
+        badge: { n: '3', t: 'Fases que se repiten en cada reto' },
         primary: PROPUESTA('colegios'),
         secondary: { t: 'Ver el ciclo', h: '#ciclo' }
       },
@@ -854,16 +854,16 @@ module.exports = [
         bg: 'blue',
         eyebrow: 'En números',
         h2: 'Lo que hemos construido',
-        items: [['10', 'episodios de Hablando con profes con docentes de física, matemáticas y tecnología'], ['10', 'guías docentes publicadas y de descarga gratuita'], ['3', 'experiencias documentadas con fundaciones y universidades en 2026'], ['2', 'libros de física conceptual publicados']]
+        items: [['10', 'Episodios de Hablando con profes con docentes de física, matemáticas y tecnología'], ['10', 'Guías docentes publicadas y de descarga gratuita'], ['3', 'Experiencias documentadas con fundaciones y universidades en 2026'], ['2', 'Libros de física conceptual publicados']]
       },
       {
         type: 'cards',
         id: 'hacemos',
-        eyebrow: 'Qué hacemos',
+        eyebrow: '¿Qué hacemos?',
         h2: 'Cuatro frentes de trabajo',
         cols: 4,
         items: [
-          { icon: 'robot', h3: 'Programas para colegios', p: 'Robótica, astronomía y semilleros STEM.', href: '/colegios/', link: 'Ver programas' },
+          { icon: 'robot', h3: 'Programas para colegios', p: 'Robótica, astronomía y proyectos STEM.', href: '/colegios/', link: 'Ver programas' },
           { icon: 'layers', h3: 'Consultoría educativa', p: 'Currículo, formación docente y evaluación.', href: '/consultoria-educativa/', link: 'Ver consultoría' },
           { icon: 'chat', h3: 'Hablando con profes', p: 'Una serie en video con docentes en ejercicio.', href: '/profes.html', link: 'Ver la serie' },
           { icon: 'book', h3: 'Publicaciones', p: 'Libros y artículos sobre enseñanza de la física.', href: '/publicaciones.html', link: 'Ver publicaciones' }
@@ -884,13 +884,13 @@ module.exports = [
         type: 'team',
         id: 'equipo',
         eyebrow: 'Equipo',
-        h2: 'Quiénes diseñamos y facilitamos los programas',
+        h2: '¿Quiénes diseñamos y facilitamos los programas?',
         intro: 'Somos docentes de física, matemáticas y computación. Nosotros preparamos cada reto, lo llevamos al aula y escribimos el informe para el colegio.',
         people: [
-          { name: 'Paco H. Talero L.', photo: IMG + 'equipo-paco-talero.jpg', role: 'Física', p: 'Profesor de física de la Universidad Central, doctor en enseñanza y autor de libros de física conceptual.' },
+          { name: 'Paco H. Talero L.', photo: IMG + 'equipo-paco-talero.jpg', role: 'Física educativa', p: 'Profesor de física, doctor en ciencias en física educativa del IPN y autor de libros de física.' },
           { name: 'Angela Liliana Talero', photo: IMG + 'equipo-angela-talero.jpg', role: 'Educación', p: 'Docente formada en la Universidad Pedagógica Nacional.' },
           { name: 'Johannes Talero', photo: IMG + 'equipo-johannes-talero.jpg', role: 'Matemáticas e IA', p: 'Matemático e ingeniero de inteligencia artificial formado en la Universidad de los Andes.' },
-          { name: 'Innes Delgado', photo: IMG + 'equipo-innes-delgado.jpg', role: 'Educación', p: 'Doctora en enseñanza.' },
+          { name: 'Inés Delgado Rodríguez', photo: IMG + 'equipo-innes-delgado.jpg', role: 'Educación', p: 'Doctora en didáctica de la física, Université de Paris.' },
           { name: 'Andrés Felipe González Cáceres', photo: IMG + 'equipo-andres-gonzalez.jpg', role: 'Física', p: 'Licenciado en Física de la Universidad Pedagógica Nacional y docente de física y matemáticas.' },
           { name: 'Estefanía Barragán', photo: IMG + 'equipo-estefania-barragan.jpg', role: 'Administración', p: 'Administradora de empresas de la Universidad del Rosario.' }
         ]
@@ -905,7 +905,7 @@ module.exports = [
       {
         type: 'cta',
         h2: '¿Quieres trabajar con nosotros?',
-        p: 'Colegios, universidades, fundaciones y empresas: cuéntanos qué tienes en mente.',
+        p: 'Colegios, universidades, fundaciones y empresas: cuéntanos, ¿qué tienes en mente?',
         primary: { t: 'Solicitar propuesta', h: '/solicitar-propuesta/?servicio=otro' },
         secondary: { t: 'Escribir por WhatsApp', h: 'WHATSAPP' }
       }

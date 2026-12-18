@@ -17,7 +17,7 @@ const abs = src => !src ? '' : /^https?:/.test(src) ? src : '/' + String(src).re
 function related(post) {
   if (/16-semanas|pensamiento-computacional/.test(post.slug)) return ['/colegios/robotica/', 'Talleres de robótica para colegios', 'Llevamos este tipo de experiencia a tu institución.'];
   if (/sol-te-sorprendió|sol-te-sorprendio/.test(post.slug)) return ['/colegios/astronomia/', 'Talleres de astronomía escolar', 'Retos de astronomía diurna para tu colegio.'];
-  if (/accion-reaccion/.test(post.slug)) return ['/colegios/', 'Programas STEM para colegios', 'Talleres, cursos y semilleros por retos.'];
+  if (/accion-reaccion/.test(post.slug)) return ['/colegios/', 'Programas STEM para colegios', 'Talleres, cursos y proyectos por retos.'];
   if (/aprendizaje-por-retos/.test(post.slug)) return ['/metodologia/', 'El método PhyMaC', 'El ciclo de tres fases, explicado con un ejemplo.'];
   if (/alegoria/.test(post.slug)) return ['/publicaciones.html', 'Publicaciones de la fundación', 'Los libros del profesor Paco H. Talero L.'];
   return ['/experiencias/', 'Experiencias documentadas', 'Lo que pasa cuando un grupo acepta el reto.'];

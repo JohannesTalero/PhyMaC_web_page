@@ -51,7 +51,7 @@ function footer() {
 <div><a class="brand" href="/"><img src="/imagenes/logo.svg" alt="" width="44" height="44"><span>PhyMaC</span></a>
 <p class="tagline">Fundación de educación STEM. Siempre hay algo por descubrir: tú pones el ingenio, nosotros, la lúdica y los retos.</p>
 <div class="social">${social.join('')}</div></div>
-${col('Programas', [['Programas para colegios', '/colegios/'], ['Robótica educativa', '/colegios/robotica/'], ['Astronomía escolar', '/colegios/astronomia/'], ['Semilleros STEM', '/colegios/semilleros-stem/'], ['Consultoría educativa', '/consultoria-educativa/']])}
+${col('Programas', [['Programas para colegios', '/colegios/'], ['Robótica educativa', '/colegios/robotica/'], ['Astronomía escolar', '/colegios/astronomia/'], ['Proyectos STEM', '/colegios/proyectos-stem/'], ['Consultoría educativa', '/consultoria-educativa/']])}
 ${col('Aprende con nosotros', [['Metodología', '/metodologia/'], ['Experiencias', '/experiencias/'], ['Hablando con profes', '/profes.html'], ['Recursos y guías', '/recursos/'], ['Blog', '/blog.html'], ['Publicaciones', '/publicaciones.html']])}
 ${col('Fundación', [['Nosotros', '/equipo/'], ['Servicios', '/servicios.html'], ['Contacto y agenda', '/contacto.html'], ['Solicitar propuesta', '/solicitar-propuesta/'], ['Política de privacidad', '/privacidad.html']])}
 </div>

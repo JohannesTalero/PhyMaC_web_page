@@ -174,8 +174,8 @@ ${b.badge ? `<div class="hero-badge"><strong>${esc(b.badge.n)}</strong><span>${e
   },
   episodes(b) {
     const list = b.slugs.map(s => episodes.find(e => e.slug === s)).filter(Boolean);
-    // Los invitados de la serie no son el equipo de PhyMaC: la nota lo deja claro donde aparezcan.
-    const note = `<p class="guest-note">Docentes invitados a la serie <a href="/profes.html">Hablando con profes</a>. Sus experiencias nos inspiran, pero no forman parte del equipo de PhyMaC ni dictan nuestros programas. <a href="/equipo/#equipo">Conoce al equipo</a>.</p>`;
+    // Los invitados de la serie no son el equipo de PhyMaC: la nota los presenta como invitados donde aparezcan.
+    const note = `<p class="guest-note">Las experiencias de los profesores invitados a nuestra serie <a href="/profes.html">Hablando con profes</a> nos inspiran, enriquecen nuestra comunidad y nos invitan a reflexionar sobre la educación.</p>`;
     return section(b, `${head(b)}<div class="grid">${list.map(ep => epCard(ep, `/episodios/${encodeURIComponent(ep.slug)}/`)).join('')}</div>${note}`);
   },
   team(b) {
